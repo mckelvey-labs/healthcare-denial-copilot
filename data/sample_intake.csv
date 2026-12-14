@@ -1,0 +1,4 @@
+case_id,member_alias,payer,provider,service_date,procedure_code,diagnosis_code,billed_amount,allowed_amount,paid_amount,patient_responsibility,adjustment_group,reason_code,remark_codes,prior_auth_on_file,prior_auth_number,timely_filing_days,duplicate_of,documentation_attached
+CSV-001,Member A,Synthetic Plan,Clinic,2026-11-04,72148,M54.50,1450.00,0,0,0,CO,197,,true,AUTH-SYN-123,30,,false
+CSV-002,Member B,Synthetic Plan,Clinic,2026-11-05,99213,J06.9,180.00,120.00,0,120.00,PR,1,,false,,20,,false
+CSV-BAD,Member C,Synthetic Plan,Clinic,2026-11-06,,J06.9,not-a-number,0,0,0,CO,16,,false,,20,,false

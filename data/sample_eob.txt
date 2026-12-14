@@ -1,0 +1,10 @@
+Synthetic Explanation of Benefits - NO REAL MEMBER DATA
+Case ID: EOB-001
+Date of Service: 2026-11-04
+Procedure Code: 72148
+Diagnosis Code: M54.50
+Billed: $1,450.00
+Paid: $0.00
+Patient Responsibility: $0.00
+Adjustment: CO-197 prior authorization
+Authorization Number: AUTH-SYN-123
