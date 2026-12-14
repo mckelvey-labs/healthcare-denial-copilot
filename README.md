@@ -2,7 +2,7 @@
 
 A portfolio-grade, synthetic-data copilot that turns a claim denial into a
 plain-English explanation, an evidence checklist, prioritized next actions,
-and a human-review decision — built by William McKelvey, combining Medicare
+and a human-review decision — built by mckelvey-labs with AI assistance, combining Medicare
 payer-operations experience with applied AI engineering.
 
 > **Safety boundary:** All data is synthetic. This is an educational prototype,
